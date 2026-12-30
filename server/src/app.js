@@ -18,6 +18,7 @@ import workflowRoutes from './routes/workflow.routes.js';
 import { checkDbConnection } from './middleware/dbCheck.middleware.js';
 
 const app = express();
+app.set('trust proxy', 1);
 
 app.use(helmet());
 
